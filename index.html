@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name — Personal Site</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#about">About</a>
+      <span class="nav-dot">·</span>
+      <a href="#experience">Experience</a>
+      <span class="nav-dot">·</span>
+      <a href="#works">Works</a>
+      <span class="nav-dot">·</span>
+      <a href="#gallery">Gallery</a>
+      <span class="nav-dot">·</span>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-avatar">
+        <!-- Replace with your photo: <img src="images/avatar.jpg" alt="Your Name"> -->
+        <div class="avatar-placeholder">YN</div>
+      </div>
+      <h1 class="hero-name">Your Name</h1>
+      <div class="hero-line"></div>
+      <p class="hero-tagline">Photographer · Creator · Storyteller</p>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <h2 class="section-title">About</h2>
+      <div class="section-content">
+        <p>
+          Write a short introduction about yourself here. Who you are, what you do,
+          what drives you. Keep it personal and authentic — this is your story.
+        </p>
+        <p>
+          You can mention your background, your passions, your philosophy.
+          Two to three short paragraphs work best.
+        </p>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <h2 class="section-title">Experience</h2>
+      <div class="section-content">
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">2022 — Present</div>
+            <div class="timeline-detail">
+              <h3>Job Title</h3>
+              <p class="timeline-company">Company Name</p>
+              <p>Brief description of your role and key achievements.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">2019 — 2022</div>
+            <div class="timeline-detail">
+              <h3>Job Title</h3>
+              <p class="timeline-company">Company Name</p>
+              <p>Brief description of your role and key achievements.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">2016 — 2019</div>
+            <div class="timeline-detail">
+              <h3>Job Title</h3>
+              <p class="timeline-company">Company Name</p>
+              <p>Brief description of your role and key achievements.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Works -->
+    <section class="section" id="works">
+      <h2 class="section-title">Works</h2>
+      <div class="section-content">
+        <ul class="works-list">
+          <li class="works-item">
+            <a href="https://example.com/project1" target="_blank" rel="noopener">
+              <span class="works-name">Project Name One</span>
+              <span class="works-arrow">↗</span>
+            </a>
+          </li>
+          <li class="works-item">
+            <a href="https://example.com/project2" target="_blank" rel="noopener">
+              <span class="works-name">Project Name Two</span>
+              <span class="works-arrow">↗</span>
+            </a>
+          </li>
+          <li class="works-item">
+            <a href="https://example.com/project3" target="_blank" rel="noopener">
+              <span class="works-name">Project Name Three</span>
+              <span class="works-arrow">↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section" id="gallery">
+      <h2 class="section-title">Gallery</h2>
+      <div class="section-content">
+        <div class="gallery-grid">
+          <!-- Replace src with your actual photos -->
+          <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=400&fit=crop" alt="Photo 1">
+          </div>
+          <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&h=400&fit=crop" alt="Photo 2">
+          </div>
+          <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=600&h=400&fit=crop" alt="Photo 3">
+          </div>
+          <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=600&h=400&fit=crop" alt="Photo 4">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <footer class="footer" id="contact">
+      <div class="footer-line"></div>
+      <div class="footer-links">
+        <a href="mailto:your@email.com">Email</a>
+        <span class="nav-dot">·</span>
+        <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
+        <span class="nav-dot">·</span>
+        <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Your Name</p>
+    </footer>
+
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
